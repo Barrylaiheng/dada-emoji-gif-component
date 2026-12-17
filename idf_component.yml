@@ -1,0 +1,9 @@
+## IDF Component Manager 清单文件
+## 组件注册表: https://components.espressif.com/
+dependencies:
+  lvgl/lvgl: ">=9.0"
+version: "1.0.0"
+description: "DaDa 机器人 GIF 表情包 —— 21 个小智标准命名的动态表情，Python 程序化生成，无外部素材"
+repository: "https://github.com/Barrylaiheng/dada-emoji-gif-component"
+license: "MIT"
+url: "https://github.com/Barrylaiheng/dada-emoji-gif-component"

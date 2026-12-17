@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 生成脚本的中间产物（正式 GIF 已提交在 gifs/）
+dada/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# ESP-IDF 构建产物
+build/
+sdkconfig
+managed_components/
+dependencies.lock
