@@ -100,6 +100,16 @@ python tools/generate_dada.py
 - 文件名遵循小智 AI（xiaozhi-esp32）开源项目的 `EmojiCollection` 标准命名，仅为兼容约定；表情图形本身为本项目原创绘制。
 - **本仓库刻意不包含任何取自 OTTO 或其他第三方项目的参考图片**，仅保留原创的 DaDa 表情。
 
+## 支持与反馈
+
+如果这个项目帮到了你，欢迎给个 ⭐ —— 这是我继续更新的动力。
+
+想请我喝杯咖啡也欢迎（微信扫码，金额随意）：
+
+<img src="image/reward.png" width="200">
+
+有问题或建议，提个 Issue 就好。
+
 ## English
 
 DaDa emoji GIF component: 21 original animated GIFs (240×240) matching the Xiaozhi AI `EmojiCollection` standard, programmatically generated with Python, no external art assets. Use them by uploading the GIFs to the Xiaozhi AI web console, or reference this repo as an ESP-IDF component (`get_version` / `get_count` / `get_name`). MIT licensed. See the table above for the live previews and the Chinese sections for the full guide.
